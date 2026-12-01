@@ -1,0 +1,10 @@
+{
+  "name": "Vyom",
+  "description": "A clean, minimal, dark-themed food and cosmetics ingredient intelligence platform with detailed safety analysis, age-group risk ratings, and custom health settings.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
